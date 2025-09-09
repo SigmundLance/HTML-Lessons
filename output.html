@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Output</title>
+    <style>
+        body {
+            font-family: Calibri, sans-serif;
+            background-color: #E7F2EF;
+        }
+        
+        h1,
+        h2 {
+            text-align: center;
+            color: #708993;
+        }
+        
+        pre {
+            background: #A1C2BD;
+            padding: 5px;
+        }
+        
+        ol {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="text-align: center;">JavaScript Output</h1>
+    <p><b>JavaScript Output Link</b>: <a href="https://www.w3schools.com/js/js_output.asp" target="_blank">W3Schools JavaScript Output</a></p>
+
+    <h2>JavaScript Display Possibilities</h2>
+    <p>JavaScript can <b>"display"</b> data in different ways:</p>
+    <ul>
+        <li>Writing into an HTML element, using <code>innerHTML</code> or <code>innerText</code></li>
+        <li>Writing into the HTML output using <code>document.write()</code></li>
+        <li>Writing into an alert box, using <code>window.alert()</code></li>
+        <li>Writing into the browser console, using <code>console.log()</code></li>
+    </ul>
+
+    <h3>Using innerHTML</h3>
+    <p>To access an HTML element, you can use the <code><b>document.getElementById()</b></code> method:</p>
+    <ul>
+        <li>Use the <b>id</b> attribute to identify the HTML element.</li>
+    </ul>
+    <p>Then use the <b>innerHTML</b> property to change the HTML content of the HTML element: </p>
+    <pre><!-- Para ang tags ay madisplay ng sakto sa katulad ng written na HTML source code-->
+&lt;!DOCTYPE html&gt; <!--< (less than) = &lt; > (greater than) = &gt; (Ginagamit para prevent it from being interpreted ng browser as the beginning ng HTML tag)-->
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;h1&gt;My First Web Page&lt;/h1&gt;
+&lt;p&gt;My First Paragraph&lt;/p&gt;
+
+&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+document.getElementById("demo").innerHTML = "&lt;h2&gt;Hello World&lt;/h2&gt;";
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <h3>Using innerText</h3>
+    <p>To access an HTML element, use the <code><b>document.getElementById(id)</b></code> method.</p>
+    <p>Then use the <b>innerText</b> property to change the text content of the HTML element: </p>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;h1&gt;My First Web Page&lt;/h1&gt;
+&lt;p&gt;My First Paragraph&lt;/p&gt;
+
+&lt;p id="demo"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+document.getElementById("demo").innerText = "Hello World";
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <h3>Using document.write()</h3>
+    <p>For testing purposes, it is convenient to use <code><b>document.write()</b></code>:</p>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;h1&gt;My First Web Page&lt;/h1&gt;
+&lt;p&gt;My first paragraph.&lt;/p&gt;
+
+&lt;script&gt;
+document.write(5 + 6);
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    <p>Using <code>document.write()</code> after a page loads will delete all existing HTML:</p>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;h1&gt;My First Web Page&lt;/h1&gt;
+&lt;p&gt;My first paragraph.&lt;/p&gt;
+
+&lt;button type="button" onclick="document.write(5 + 6)"&gt;Try it&lt;/button&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <h3>Using window.alert()</h3>
+    <p>Display data in an alert box:</p>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;h1&gt;My First Web Page&lt;/h1&gt;
+&lt;p&gt;My first paragraph.&lt;/p&gt;
+
+&lt;script&gt;
+window.alert(5 + 6);
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    <p>You can omit <code>window</code> because it is the global object:</p>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;h1&gt;My First Web Page&lt;/h1&gt;
+&lt;p&gt;My first paragraph.&lt;/p&gt;
+
+&lt;script&gt;
+alert(5 + 6);
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <h3>Using console.log()</h3>
+    <p>For debugging in the browser console:</p>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;script&gt;
+console.log(5 + 6);
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <h3>JavaScript Print</h3>
+    <p><b style="color:#708993;">Note:</b> JavaScript does not have a print object, but you can print the current window:</p>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;button onclick="window.print()"&gt;Print this page&lt;/button&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+</body>
+
+</html>

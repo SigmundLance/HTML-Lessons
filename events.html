@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events</title>
+    <style>
+        body {
+            font-family: Calibri, sans-serif;
+            background-color: #E7F2EF;
+        }
+        
+        h1,
+        h2 {
+            text-align: center;
+        }
+        
+        pre {
+            background: #A1C2BD;
+            padding: 5px;
+        }
+        
+        table {
+            border-collapse: collapse;
+            /* Para ang adjacent table cells are rendered as a single cell */
+            width: 80%;
+            margin: 10px auto;
+        }
+        
+        table,
+        th,
+        td {
+            border: 1px solid #19183B;
+            padding: 5px;
+            text-align: left;
+        }
+        
+        ol {
+            margin-left: 20px;
+        }
+        
+        ul {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>JavaScript Events</h1>
+
+    <h2>Introduction</h2>
+    <p>HTML events are "things" that happen to HTML elements. JavaScript can "react" to these events.</p>
+
+    <h2>HTML Events</h2>
+    <p>An HTML event can be something the browser does or something a user does. Examples:</p>
+    <ul>
+        <li>An HTML web page has finished loading</li>
+        <li>An HTML input field was changed</li>
+        <li>An HTML button was clicked</li>
+    </ul>
+    <p>JavaScript lets you execute code when events are detected. HTML allows event handler attributes with JavaScript code:</p>
+    <pre>
+With single quotes:  &lt;element event='some JavaScript'&gt;
+With double quotes:  &lt;element event="some JavaScript"&gt;
+    </pre>
+
+    <h2>Examples of Event Handling</h2>
+    <p>Example using <code>onclick</code> with <code>getElementById</code>:</p>
+    <pre>
+&lt;button onclick="document.getElementById('demo').innerHTML = Date()"&gt;The time is?&lt;/button&gt;
+    </pre>
+
+    <p>Example using <code>this.innerHTML</code> to modify its own element:</p>
+    <pre>
+&lt;button onclick="this.innerHTML = Date()"&gt;The time is?&lt;/button&gt;
+    </pre>
+
+    <p>Example calling a function instead of inline code:</p>
+    <pre>
+&lt;button onclick="displayDate()"&gt;The time is?&lt;/button&gt;
+    </pre>
+
+    <h2>Common HTML Events</h2>
+    <table>
+        <tr>
+            <th>Event</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td><b style="color:#708993;">onchange</b></td>
+            <td>An HTML element has been changed</td>
+        </tr>
+        <tr>
+            <td><b style="color:#708993;">onclick</b></td>
+            <td>The user clicks an HTML element</td>
+        </tr>
+        <tr>
+            <td><b style="color: #708993;">onmouseover</b></td>
+            <td>The user moves the mouse over an HTML element</td>
+        </tr>
+        <tr>
+            <td><b style="color:#708993;">onmouseout</b></td>
+            <td>The user moves the mouse away from an HTML element</td>
+        </tr>
+        <tr>
+            <td><b style="color:#708993;">onkeydown</b></td>
+            <td>The user pushes a keyboard key</td>
+        </tr>
+        <tr>
+            <td><b style="color:#708993;">onload</b></td>
+            <td>The browser has finished loading the page</td>
+        </tr>
+    </table>
+    <p><b style="color:#708993;">Note:</b> For a complete list: W3Schools JavaScript Reference HTML DOM Events.</p>
+
+    <h2>JavaScript Event Handlers</h2>
+    <p>Event handlers can be used to handle and verify user input, actions, and browser events:</p>
+    <ul>
+        <li>Things that should be done every time a page loads</li>
+        <li>Things that should be done when the page is closed</li>
+        <li>Actions performed when a user clicks a button</li>
+        <li>Content verified when a user inputs data</li>
+        <li>And more …</li>
+    </ul>
+
+    <p>Ways to use JavaScript with events:</p>
+    <ul>
+        <li>HTML event attributes executing JavaScript code directly</li>
+        <li>HTML event attributes calling JavaScript functions</li>
+        <li>Assign your own event handler functions to HTML elements</li>
+        <li>Prevent events from being sent or handled</li>
+        <li>And more …</li>
+    </ul>
+
+</body>
+
+</html>

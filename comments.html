@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Comments</title>
+    <style>
+        body {
+            font-family: Calibri, sans-serif;
+            background-color: #E7F2EF;
+        }
+        
+        h1,
+        h2 {
+            text-align: center;
+            color: #708993;
+        }
+        
+        pre {
+            background: #A1C2BD;
+            padding: 5px;
+        }
+        
+        ol {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>JavaScript Comments</h1>
+
+    <h2>Introduction</h2>
+    <p>JavaScript comments can be used to explain code, make it more readable, and prevent execution when testing alternative code.</p>
+
+    <h2>Single Line Comments</h2>
+    <p>Single line comments start with <code>//</code>. Any text between <code>//</code> and the end of the line will be ignored by JavaScript.</p>
+    <p>Example: comment before code line:</p>
+    <pre>
+// Change heading:
+document.getElementById("myH").innerHTML = "My First Page";
+
+// Change paragraph:
+document.getElementById("myP").innerHTML = "My first paragraph.";
+    </pre>
+    <p>Example: comment at the end of the line:</p>
+    <pre>
+let x = 5;      // Declare x, give it the value of 5
+let y = x + 2;  // Declare y, give it the value of x + 2
+    </pre>
+
+    <h2>Multi-line Comments</h2>
+    <p>Multi-line comments start with <code>/*</code> and end with <code>*/</code>. Any text between will be ignored by JavaScript.</p>
+    <p>Example:</p>
+    <pre>
+/*
+The code below will change
+the heading with id = "myH"
+and the paragraph with id = "myP"
+in my web page:
+*/
+document.getElementById("myH").innerHTML = "My First Page";
+document.getElementById("myP").innerHTML = "My first paragraph.";
+    </pre>
+    <p>Note: Single line comments are most common; block comments are often used for formal documentation.</p>
+
+    <h2>Using Comments to Prevent Execution</h2>
+    <p>Comments can prevent execution of code, which is useful for testing.</p>
+    <p>Example: using <code>//</code> to comment a single line:</p>
+    <pre>
+//document.getElementById("myH").innerHTML = "My First Page";
+document.getElementById("myP").innerHTML = "My first paragraph.";
+    </pre>
+    <p>Example: using a comment block to prevent execution of multiple lines:</p>
+    <pre>
+/*
+document.getElementById("myH").innerHTML = "My First Page";
+document.getElementById("myP").innerHTML = "My first paragraph.";
+*/
+    </pre>
+
+</body>
+
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Where To</title>
+    <style>
+        body {
+            font-family: Calibri, sans-serif;
+            background-color: #E7F2EF;
+        }
+        
+        h1,
+        h2 {
+            text-align: center;
+            color: #708993;
+        }
+        
+        pre {
+            background: #A1C2BD;
+            padding: 5px;
+        }
+        
+        ol {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="text-align: center;">JavaScript WhereTo</h1>
+    <p><b>JavaScript Introduction Link</b>: <a href="https://www.w3schools.com/js/js_whereto.asp" target="_blank">W3Schools JavaScript Where To</a></p>
+
+    <h2>The &lt;script&gt; Tag</h2>
+    <p>In HTML, JavaScript code is inserted between <code>&lt;script&gt;</code> and <code>&lt;/script&gt;</code> tags.</p>
+    <pre>
+&lt;script&gt;
+document.getElementById("demo").innerHTML = "My First JavaScript";
+&lt;/script&gt;
+    </pre>
+    <p><b>Note:</b> Old JavaScript examples may use a type attribute: <b><code>&lt;script type="text/javascript"&gt;</code>.</b></p>
+    <ul>
+        <li>The type attribute is <b>not required.</b></li>
+        <li>JavaScript is the <b>default scripting language in HTML</b>.</li>
+    </ul>
+
+    <h2>JavaScript Functions and Events</h2>
+    <p>A JavaScript function is a block of code that can be executed when "called" for. Functions can be called when an event occurs, like when the user clicks a button. You will learn more about functions and events in later chapters.</p>
+
+    <h2>JavaScript in &lt;head&gt; or &lt;body&gt;</h2>
+    <p>You can place scripts in the <code>&lt;body&gt;</code>, <code>&lt;head&gt;</code>, or both.</p>
+
+    <h3>JavaScript in &lt;head&gt;</h3>
+    <pre> <!-- Para ang tags ay madisplay ng sakto sa katulad ng written na HTML source code-->
+&lt;!DOCTYPE html&gt; <!--< (less than) = &lt; > (greater than) = &gt; (Ginagamit para prevent it from being interpreted ng browser as the beginning ng HTML tag)-->
+&lt;html&gt;
+&lt;head&gt;
+&lt;script&gt;
+function myFunction() {
+    document.getElementById("demo").innerHTML = "Paragraph changed.";
+}
+&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;h2&gt;Demo JavaScript in Head&lt;/h2&gt;
+
+&lt;p id="demo"&gt;A Paragraph&lt;/p&gt;
+&lt;button type="button" onclick="myFunction()"&gt;Try it&lt;/button&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <h3>JavaScript in &lt;body&gt;</h3>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;h2&gt;Demo JavaScript in Body&lt;/h2&gt;
+
+&lt;p id="demo"&gt;A Paragraph&lt;/p&gt;
+
+&lt;button type="button" onclick="myFunction()"&gt;Try it&lt;/button&gt;
+
+&lt;script&gt;
+function myFunction() {
+    document.getElementById("demo").innerHTML = "Paragraph changed.";
+}
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+    <p><b>Note</b>: Placing scripts at the bottom of the <code>&lt;body&gt;</code> element improves display speed, because script interpretation can slow down rendering.</p>
+
+    <h2><b>External JavaScript</b></h2>
+    <p>Scripts can also be placed in external files.</p>
+    <pre>
+External file: myScript.js
+function myFunction() {
+    document.getElementById("demo").innerHTML = "Paragraph changed.";
+}
+    </pre>
+    <p><b>Note</b>: You can use an <b>external script</b>, put the filename in the <code>src</code> attribute of a <code>&lt;script&gt;</code> tag:</p>
+    <pre>&lt;script src="myScript.js"&gt;&lt;/script&gt;</pre>
+    <p>External scripts can be placed in &lt;head&gt; or &lt;body&gt;, and behave as if located where the <code>&lt;script&gt;</code> tag is placed. External scripts cannot contain <code>&lt;script&gt;</code> tags themselves.</p>
+
+    <h3><b>External JavaScript Advantages</b></h3>
+    <ul>
+        <li>Separates HTML and code</li>
+        <li>Makes HTML and JavaScript easier to read and maintain</li>
+        <li>Cached JavaScript files can speed up page loads</li>
+    </ul>
+    <p><b>Note</b>: You can add several script files to one page, use several script tags:</p>
+    <pre>
+&lt;script src="myScript1.js"&gt;&lt;/script&gt;
+&lt;script src="myScript2.js"&gt;&lt;/script&gt;
+    </pre>
+
+    <h3>External References</h3>
+    <p>An external script can be referenced in 3 ways:</p>
+    <ul>
+        <il><b>With a full URL</b>: <pre>&lt;script src="https://www.w3schools.com/js/myScript.js"&gt;&lt;/script&gt;</pre></li>
+            <li><b>With a file path</b>: <pre>&lt;script src="/js/myScript.js"&gt;&lt;/script&gt;</pre></li>
+            <li><b>Without any path</b>: <pre>&lt;script src="myScript.js"&gt;&lt;/script&gt;</pre></li>
+    </ul>
+
+</body>
+
+</html>

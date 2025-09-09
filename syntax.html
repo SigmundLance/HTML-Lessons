@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Syntax</title>
+    <style>
+        body {
+            font-family: Calibri, sans-serif;
+            background-color: #E7F2EF;
+        }
+        
+        h1,
+        h2 {
+            text-align: center;
+            color: #708993;
+        }
+        
+        pre {
+            background: #A1C2BD;
+            padding: 5px;
+        }
+        
+        ol {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>JavaScript Syntax</h1>
+    <h2 style="color:#19183B;">Syntax Rules</h2>
+
+    <p>Rules how Programs Must be Constructed:</p>
+    <pre> <!-- Para ang tags ay madisplay ng sakto sa katulad ng written na HTML source code-->
+// How to Declare variables:
+let x = 5;
+let y = 6;
+
+// How to Compute values:
+let z = x + y;
+
+// I am a Comment. I do Nothing
+    </pre>
+
+    <h2>JavaScript Values</h2>
+    <p>The JavaScript syntax defines two types of values:</p>
+    <ol>
+        <li><b>Literals</b> (Fixed values)</li>
+        <li><b>Variables</b> (Variable values)</li>
+    </ol>
+
+    <h2>JavaScript Literals</h2>
+    <p>The most important syntax rules for literals (fixed values) are:</p>
+    <p>Numbers are written with or without decimals:</p>
+    <pre>
+10.50
+1001
+    </pre>
+    <p>Strings are text, written within double or single quotes:</p>
+    <pre>
+"Melo Melvin"
+'Melo Melvin'
+    </pre>
+
+    <h2>JavaScript Variables</h2>
+    <p>Variables are containers for storing data values. Variables must be identified with unique names.</p>
+    <pre>
+// Define x as a variable
+let x;
+
+// Assign the value 6 to x
+x = 6;
+    </pre>
+
+    <h2>JavaScript Identifiers</h2>
+    <p>Identifiers are used to name variables, keywords, and functions.</p>
+    <p>The rules for legal names are:</p>
+    <table border="1" cellpadding="5">
+        <!--  Border ay sa kapal ng border  while Cell padding specifies ang margin/ space between sa cell content at borders niya-->
+        <tr>
+            <!-- <tr> (Table Row) para madefine ang row within an HTML table-->
+            <th>A name must begin with</th>
+            <!-- <th> (Table Header) para sa table header/head-->
+            <th>A name can contain</th>
+        </tr>
+        <tr>
+            <td>A letter (A-Z or a-z)</td>
+            <!-- <td> (Table Data) para madefine ang standard data cell within ng HTML table-->
+            <td>A letter (A-Z or a-z), a number (0-9), a dollar sign ($), an underscore (_)</td>
+        </tr>
+        <tr>
+            <td>A dollar sign ($)</td>
+            <td>A dollar sign ($)</td>
+        </tr>
+        <tr>
+            <td>An underscore (_)</td>
+            <td>An underscore (_)</td>
+        </tr>
+    </table>
+    <p><b style="color:#708993;">Note:</b> Numbers are not allowed as the first character in names.</p>
+
+    <h2>JavaScript Keywords</h2>
+    <p>JavaScript keywords are used to define actions. The <code>let</code> and <code>const</code> keywords create variables:</p>
+    <pre>
+let x = 5;
+const fname = "Melo";
+    </pre>
+
+    <h2>JavaScript Operators</h2>
+    <p>Assignment operators (<code>=</code>) assign values to variables:</p>
+    <pre>
+let x = 5;
+let y = 6;
+let sum = x + y;
+    </pre>
+    <p>Arithmetic operators (<code>+ - * /</code>) compute values:</p>
+    <pre>
+5 * 10
+    </pre>
+
+    <h2>JavaScript Expressions</h2>
+    <p>An <b>expression</b> is a combination of values, variables, and operators, which computes to a value.</p>
+    <p>Examples:</p>
+    <pre>
+(5 + 6) * 10  // evaluates to 110
+x * 10
+"Melo" + " " + "Melvin"  // evaluates to "Melo Melvin"
+"Melo" + " " + "Melvin"
+    </pre>
+
+    <h2>JavaScript Comments</h2>
+    <p>Code after double slashes <code>//</code> or between <code>/* */</code> is treated as a comment.</p>
+    <pre>
+let x = 5;   // I will be executed
+
+// x = 6;   I will NOT be executed
+    </pre>
+    <p><b style="color:#708993;">Note:</b> You will learn more about comments in a later chapter.</p>
+
+    <h2>JavaScript is Case Sensitive</h2>
+    <p>All JavaScript identifiers are <b style="color:#708993;">case sensitive</b>:</p>
+    <pre>
+let lastName = "Melo";
+let lastname = "Melvin";
+    </pre>
+    <p><b style="color:#708993;">Note:</b> JavaScript does not interpret <code>LET</code> or <code>Let</code> as the keyword <code>let</code>.</p>
+
+    <h2>JavaScript and Camel Case</h2>
+    <p>Ways of joining multiple words into one variable name:</p>
+    <ul>
+        <li><b>Hyphens:</b> first-name, last-name (<b style="color:#708993;">Note:</b> Not allowed in JavaScript)</li>
+        <li><b>Underscore:</b> first_name, last_name</li>
+        <li><b>Upper Camel Case (Pascal Case):</b> FirstName, LastName</li>
+        <li><b>Lower Camel Case:</b> firstName, lastName</li>
+    </ul>
+    <p>JavaScript programmers tend to use lower camel case for variables, starting with a lowercase letter.</p>
+
+</body>
+
+</html>
